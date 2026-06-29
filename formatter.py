@@ -14,10 +14,10 @@ def format_message(issues):
         priority = fields["priority"]["name"]
 
         message += (
-            f"📌 {key}\n"
-            f"📝 標題：{summary}\n"
-            f"🚦 狀態：{status}\n"
-            f"🔥 優先級：{priority}\n"
+            f"{key}\n"
+            f"標題：{summary}\n"
+            f"狀態：{status}\n"
+            f"優先級：{priority}\n"
             "────────────────\n"
         )
 
